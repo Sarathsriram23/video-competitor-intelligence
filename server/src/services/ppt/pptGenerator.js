@@ -230,7 +230,7 @@ export const generateReportPPTX = async (reportData) => {
     ];
 
     slide.addChart(ppt.ChartType.bar, chartData, {
-      x: 0.8, y: 1.3, w: 6.2, h: 5.0,
+      x: 0.8, y: 1.3, w: 5.6, h: 5.0,
       showLegend: false,
       title: 'YouTube Subscriber Count Comparison',
       showTitle: true,
@@ -262,7 +262,7 @@ export const generateReportPPTX = async (reportData) => {
     ];
 
     slide.addTable(tableRows, {
-      x: 7.2, y: 1.3, w: 5.3, h: 5.0,
+      x: 6.9, y: 1.3, w: 5.6, h: 5.0,
       fontSize: 10,
       border: { pt: 1, color: COLORS.border }
     });
@@ -293,7 +293,7 @@ export const generateReportPPTX = async (reportData) => {
     ];
 
     slide.addChart(ppt.ChartType.bar, chartData, {
-      x: 0.8, y: 1.3, w: 6.2, h: 5.0,
+      x: 0.8, y: 1.3, w: 5.6, h: 5.0,
       showLegend: false,
       title: 'Posting Consistency Index (0-100)',
       showTitle: true,
@@ -306,11 +306,11 @@ export const generateReportPPTX = async (reportData) => {
 
     // Right Column: Cadence Insights Panel
     slide.addShape(ppt.ShapeType.rect, { 
-      x: 7.2, y: 1.3, w: 5.3, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
+      x: 6.9, y: 1.3, w: 5.6, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
     });
     
     slide.addText('CADENCE & UPLOAD ACTIVITY METRICS', {
-      x: 7.5, y: 1.6, w: 4.7, h: 0.3,
+      x: 7.2, y: 1.6, w: 5.0, h: 0.3,
       fontSize: 11, bold: true, color: COLORS.primary, fontFace: 'Arial'
     });
 
@@ -321,7 +321,7 @@ export const generateReportPPTX = async (reportData) => {
     }).join('\n\n');
 
     slide.addText(bulletLines, {
-      x: 7.5, y: 2.1, w: 4.7, h: 3.8,
+      x: 7.2, y: 2.1, w: 5.0, h: 3.8,
       fontSize: 10.5,
       color: COLORS.textMutedDark,
       fontFace: 'Arial',
@@ -354,7 +354,7 @@ export const generateReportPPTX = async (reportData) => {
     ];
 
     slide.addChart(ppt.ChartType.bar, chartData, {
-      x: 0.8, y: 1.3, w: 6.2, h: 5.0,
+      x: 0.8, y: 1.3, w: 5.6, h: 5.0,
       showLegend: false,
       title: 'Average Engagement Rate (%) on Recent Videos',
       showTitle: true,
@@ -366,11 +366,11 @@ export const generateReportPPTX = async (reportData) => {
 
     // Right side: Narrative & Averages
     slide.addShape(ppt.ShapeType.rect, { 
-      x: 7.2, y: 1.3, w: 5.3, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
+      x: 6.9, y: 1.3, w: 5.6, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
     });
 
     slide.addText('ENGAGEMENT RATIO INSIGHTS', {
-      x: 7.5, y: 1.6, w: 4.7, h: 0.3,
+      x: 7.2, y: 1.6, w: 5.0, h: 0.3,
       fontSize: 11, bold: true, color: COLORS.accent, fontFace: 'Arial'
     });
 
@@ -380,7 +380,7 @@ export const generateReportPPTX = async (reportData) => {
     }).join('\n\n');
 
     slide.addText(engagementLines, {
-      x: 7.5, y: 2.1, w: 4.7, h: 3.8,
+      x: 7.2, y: 2.1, w: 5.0, h: 3.8,
       fontSize: 10.5,
       color: COLORS.textMutedDark,
       fontFace: 'Arial',
@@ -583,14 +583,14 @@ export const generateReportPPTX = async (reportData) => {
 
     // Panel 1: Untapped Topics
     slide.addShape(ppt.ShapeType.rect, { 
-      x: 0.8, y: 1.3, w: 5.6, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
+      x: 0.8, y: 1.3, w: 5.5, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
     });
     slide.addText('UNTAPPED CONTENT THEMES', {
-      x: 1.1, y: 1.6, w: 5.0, h: 0.3,
+      x: 1.1, y: 1.6, w: 4.9, h: 0.3,
       fontSize: 13, bold: true, color: COLORS.primary, fontFace: 'Arial'
     });
     slide.addText('Themes heavily targeted by competitors but neglected in your recent uploads. These represent immediate keyword hijacks.', {
-      x: 1.1, y: 1.9, w: 5.0, h: 0.6,
+      x: 1.1, y: 1.9, w: 4.9, h: 0.6,
       fontSize: 10, color: COLORS.textMutedDark, fontFace: 'Arial', lineSpacing: 12
     });
 
@@ -600,10 +600,10 @@ export const generateReportPPTX = async (reportData) => {
     
     untappedTopicsList.forEach(topic => {
       slide.addShape(ppt.ShapeType.roundRect, {
-        x: 1.1, y: gapTopicY, w: 5.0, h: 0.6, fill: COLORS.highlight, line: { color: COLORS.primaryLight, width: 1 }
+        x: 1.1, y: gapTopicY, w: 4.9, h: 0.6, fill: COLORS.highlight, line: { color: COLORS.primaryLight, width: 1 }
       });
       slide.addText(`Target keyword sector: "${truncateString(topic, 30)}"`, {
-        x: 1.3, y: gapTopicY + 0.1, w: 4.6, h: 0.4,
+        x: 1.3, y: gapTopicY + 0.1, w: 4.5, h: 0.4,
         fontSize: 11, bold: true, color: COLORS.primary, fontFace: 'Arial'
       });
       gapTopicY += 0.75;
@@ -611,14 +611,14 @@ export const generateReportPPTX = async (reportData) => {
 
     // Panel 2: Underutilized Formats
     slide.addShape(ppt.ShapeType.rect, { 
-      x: 6.9, y: 1.3, w: 5.6, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
+      x: 7.0, y: 1.3, w: 5.5, h: 5.0, fill: COLORS.white, line: { color: COLORS.border, width: 1 } 
     });
     slide.addText('UNDERUTILIZED CONTENT FORMATS', {
-      x: 7.2, y: 1.6, w: 5.0, h: 0.3,
+      x: 7.3, y: 1.6, w: 4.9, h: 0.3,
       fontSize: 13, bold: true, color: COLORS.accent, fontFace: 'Arial'
     });
     slide.addText('Format distribution categories where competitors capture audience volume but your channel lacks coverage.', {
-      x: 7.2, y: 1.9, w: 5.0, h: 0.6,
+      x: 7.3, y: 1.9, w: 4.9, h: 0.6,
       fontSize: 10, color: COLORS.textMutedDark, fontFace: 'Arial', lineSpacing: 12
     });
 
@@ -628,10 +628,10 @@ export const generateReportPPTX = async (reportData) => {
 
     underutilizedFormatsList.forEach(fmt => {
       slide.addShape(ppt.ShapeType.roundRect, {
-        x: 7.2, y: gapFormatY, w: 5.0, h: 0.6, fill: 'F5F3FF', line: { color: COLORS.accentLight, width: 1 }
+        x: 7.3, y: gapFormatY, w: 4.9, h: 0.6, fill: 'F5F3FF', line: { color: COLORS.accentLight, width: 1 }
       });
       slide.addText(`Under-represented Format: ${fmt}`, {
-        x: 7.4, y: gapFormatY + 0.1, w: 4.6, h: 0.4,
+        x: 7.5, y: gapFormatY + 0.1, w: 4.5, h: 0.4,
         fontSize: 11, bold: true, color: COLORS.accent, fontFace: 'Arial'
       });
       gapFormatY += 0.75;
@@ -721,7 +721,7 @@ export const generateReportPPTX = async (reportData) => {
     ];
 
     slide.addChart(ppt.ChartType.bar, chartData, {
-      x: 0.8, y: 1.3, w: 6.2, h: 5.0,
+      x: 0.8, y: 1.3, w: 5.6, h: 5.0,
       showLegend: false,
       title: 'Final Competitive Rating Score (out of 100)',
       showTitle: true,
@@ -753,7 +753,7 @@ export const generateReportPPTX = async (reportData) => {
     ];
 
     slide.addTable(tableRows, {
-      x: 7.2, y: 1.3, w: 5.3, h: 5.0,
+      x: 6.9, y: 1.3, w: 5.6, h: 5.0,
       fontSize: 10.5,
       border: { pt: 1, color: COLORS.border }
     });
@@ -818,10 +818,10 @@ export const generateReportPPTX = async (reportData) => {
         fontSize: 12, bold: true, color: COLORS.primaryLight, fontFace: 'Trebuchet MS'
       });
 
-      // Actions list (safe 9.5 font size to avoid overflow)
+      // Actions list (safe 9.0 font size with compact 12 line spacing to avoid card overflows)
       slide.addText(step.desc, {
         x: stepX + 0.2, y: 2.55, w: stepW - 0.4, h: 3.2,
-        fontSize: 9.5, color: COLORS.textMutedLight, fontFace: 'Arial', lineSpacing: 14
+        fontSize: 9, color: COLORS.textMutedLight, fontFace: 'Arial', lineSpacing: 12
       });
     });
   }
